@@ -1,7 +1,9 @@
 # command-execution
 
-The command-execution CLI reads a JSON command chain and writes JSON Lines.
-This npm distribution includes the Python implementation and its dependencies.
+The command-execution CLI reads a JSON command chain and writes JSON
+Lines.
+This npm distribution includes the Python implementation and its
+dependencies.
 It requires Node.js 22.0.0+ and a locally installed Python 3.12+.
 
 ```sh
@@ -9,8 +11,10 @@ npm install -g --engine-strict command-execution
 command-execution --help
 ```
 
-On Windows the launcher looks for Python using `py -3`, then `python` and
-`python3`. Set `COMMAND_EXECUTION_PYTHON` to the full path to a specific
+On Windows the launcher looks for Python using `py -3`, then `python`
+and
+`python3`. Set `COMMAND_EXECUTION_PYTHON` to the full path to a
+specific
 interpreter if needed.
 
 ```sh
@@ -22,9 +26,12 @@ The command in `argv` must be available on your platform. See the
 
 ## Python SDK from an npm installation
 
-The package also supplies the CE wheel and its Python runtime wheels in
-`vendor/`. A consumer can resolve CE with npm, verify the wheel files against
-`vendor/SHA256SUMS`, and install them into its selected Python environment
+The package also supplies the CE wheel and its Python runtime wheels
+in
+`vendor/`. A consumer can resolve CE with npm, verify the wheel files
+against
+`vendor/SHA256SUMS`, and install them into its selected Python
+environment
 without a Python index:
 
 ```bash

@@ -1,24 +1,32 @@
 # command-execution
 
 <a id="purpose"></a>
-Run ordered commands from JSON, retain their results, and choose when to forward
-stdout and stderr. The Python API also edits ordered configuration lists and
-nested JSON values, renders typed parameters, and interprets command results.
+Run ordered commands from JSON, retain their results, and choose when
+to forward
+stdout and stderr. The Python API also edits ordered configuration
+lists and
+nested JSON values, renders typed parameters, and interprets command
+results.
 
-Each command chooses sync/async execution and stop/continue on failure.
-Your commands or Bash scripts own filesystem, environment and signal policy.
+Each command chooses sync/async execution and stop/continue on
+failure.
+Your commands or Bash scripts own filesystem, environment and signal
+policy.
 Requires Python 3.12+. Command-line examples use Ubuntu.
 
 ## Install
 
-From the selected source checkout, use your prepared Python environment:
+From the selected source checkout, use your prepared Python
+environment:
 
 ```bash
 python -m pip install .
 ```
 
-For a published release, select an available 2.x version from your package index.
-See [installation and version selection](https://github.com/SbWereWolf/command-execution/blob/master/docs/maintenance.md#installation-and-versions)
+For a published release, select an available 2.x version from your
+package index.
+See
+[installation and version selection](https://github.com/SbWereWolf/command-execution/blob/master/docs/maintenance.md#installation-and-versions)
 for offline packages and verification.
 
 <a id="quickstart"></a>
@@ -33,7 +41,8 @@ command-execution run <<'JSON'
 JSON
 ```
 
-stdout contains JSON Lines: an `output` event tagged `stream: "out"` and
+stdout contains JSON Lines: an `output` event tagged `stream: "out"`
+and
 `delivery: "immediate"`, followed by a terminal `result` with
 `result.status: "succeeded"`. Decode output `data` from base64 to get
 `Hello from CE\n`. Raw child bytes do not corrupt the JSON framing.
